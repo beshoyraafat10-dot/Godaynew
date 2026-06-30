@@ -1,0 +1,18 @@
+node_modules/
+dist/
+android/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+.env
+.env.local
+*.local
+.DS_Store
+Thumbs.db
+dev-server.log
+revoke-timer.ps1
+BUILD_REPORT.md
+.claude/
+
+# stale compiled JS files (shadowed by .ts/.tsx sources)
+src/**/*.js
+vite.config.js
